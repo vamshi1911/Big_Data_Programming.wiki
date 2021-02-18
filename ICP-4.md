@@ -82,14 +82,15 @@ Using SORT by:
 
 4) Q(2) List movie ids of all movies with rating equal to 5.
 
-![](https://github.com/vamshi1911/Big_Data_Programming/blob/master/ICP%204/Documentation/C2_movies.png)
+![](https://github.com/vamshi1911/Big_Data_Programming/blob/master/ICP%204/Documentation/movie1.jpeg)
 
 ![](https://github.com/vamshi1911/Big_Data_Programming/blob/master/ICP%204/Documentation/C21_movies.png)
 
 5) Q(3) Find top 11 average rated "Action" movies with descending order of rating.
 
-![](https://github.com/vamshi1911/Big_Data_Programming/blob/master/ICP%204/Documentation/C3_movies.png)
+![](https://github.com/vamshi1911/Big_Data_Programming/blob/master/ICP%204/Documentation/movie2.jpeg)
 
+![](https://github.com/vamshi1911/Big_Data_Programming/blob/master/ICP%204/Documentation/movie3.jpeg)
 
 
 
